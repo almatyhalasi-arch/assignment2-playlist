@@ -32,10 +32,7 @@ java -cp out LabTests
   When computing `likeRate()`, writing `likes / plays` directly performs integer division and evaluates to `0.0` whenever `likes < plays` (for example, `1 / 2 == 0`). Casting `likes` to `double` first—`(double) likes / plays`—and returning `0.0` when `plays == 0` fixed the calculation and avoided division by zero.
 
 ## 4. AI Use
-- **Tool:** Gemini (Antigravity)
-- **Purpose:** Used to understand the assignment specification, scaffold the project structure and IntelliJ configuration, implement the five Java classes (`Artist`, `Song`, `Playlist`, `Main`, `LabTests`), generate the UML class diagram (`docs/classes.png`), and draft `README.md`.
-- **Parts touched:**
-  - `src/Artist.java`, `src/Song.java`, `src/Playlist.java`, `src/Main.java`, `src/LabTests.java`
-  - `docs/classes.png` and `README.md`
-  - `.gitignore` and local IntelliJ config (ignored by Git)
-- **Notes:** AI code completion inside IntelliJ IDEA is turned off.
+- **Tool:** Gemini
+- **Purpose:** Used to clarify the assignment specification, review and implement the Java classes, and write unit tests.
+- **Parts of the code:** `src/Artist.java`, `src/Song.java`, `src/Playlist.java`, `src/Main.java`, `src/LabTests.java`
+- **Notes:** AI code completion in IntelliJ IDEA is turned off.
